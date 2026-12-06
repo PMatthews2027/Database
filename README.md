@@ -35,8 +35,6 @@ SkiResort/
 └── README.md
 ```
 
-Add the Python and test files to the repository when they have been created. Adjust the names above if your actual filenames differ.
-
 ## SQL Files
 
 ### `ski_resort_database.sql`
@@ -47,12 +45,12 @@ Creates the `ski_resort` database, creates its tables, and inserts initial data.
 
 Adds the Project 5 functions and stored procedures to the existing database. It includes functions to count pass and ticket purchases and check whether a trail is open. It also includes procedures to insert a trail, record family purchases, and generate sales and trail reports.
 
-**Run order:** Run the database creation script first. Then run the Project 5 script.
+**Run order:** I run the database creation script first. Then run the Project 5 script.
 
 ## Python Application Workflows
 
 ### `module5_database_script.py`
-The application is intended to support these workflows:
+This file is intended to support these workflows:
 
 1. Add a new trail.
 2. Sell season passes to a group of customers.
@@ -93,27 +91,4 @@ Mock-based unit tests can test application behavior without modifying the real d
    python SourceCode/SkiResortApplication.py
    ```
 
-## Development Environment Versions
-
-Fill in the exact versions used on your computer before submitting.
-
-| Software |
-
-| Operating System |
-| Python |
-| MySQL Server |
-| MySQL Connector/Python |
-
-Check versions with:
-
-```bash
-python --version
-python -m pip show mysql-connector-python
-```
-
-For MySQL, run:
-
-```sql
-SELECT VERSION();
-```
 
